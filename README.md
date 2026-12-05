@@ -68,6 +68,7 @@ Battle-tested open-source engines, declarative framework bindings, and real-time
 - [Spline React Runtime](https://github.com/splinetool/react-spline) — Lightweight runtime for embedding interactive 3D scenes authored visually in Spline.
 - [Rapier Physics](https://github.com/dimforge/rapier) — High-performance deterministic Rust/WASM 3D & 2D physics engine for interactive web scenes.
 - [cannon-es](https://github.com/pmndrs/cannon-es) — Lightweight pure-JavaScript 3D rigid-body physics engine widely paired with Three.js.
+- [ThreeNative](https://github.com/ThreeNativeHQ/threenative-engine) — MIT Three.js + TypeScript game framework for AI coding agents, with MCP servers, playtests and native desktop/Android builds.
 
 ---
 
