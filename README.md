@@ -216,6 +216,7 @@ Essential tools for keeping real-time WebGL2/WebGPU sites locked at 60fps across
 - [KTX-Software](https://github.com/KhronosGroup/KTX-Software) — Official Khronos tooling for creating GPU-compressed KTX2/Basis Universal textures that drastically reduce VRAM usage.
 - [Motion3D GLB Viewer & Compressor](https://motion3d.dev/tools/glb-viewer-and-compressor/) *(Maintainer · Free Tool)* — Zero-upload browser `.glb` performance grader (triangle/draw-call/VRAM budgets) with WebP/JPEG texture compression.
 - [2026 3D E-Commerce Performance & TCO Lab Benchmark](https://motion3d.dev/benchmarks/3d-ecommerce-performance-2026/) *(Maintainer · Open Data)* — Reproducible Playwright Mobile 4G telemetry comparing self-hosted Three.js storefronts against `<model-viewer>` and SaaS configurators ([JSON dataset](https://motion3d.dev/benchmarks/3d-ecommerce-performance-2026/dataset.json)).
+- [Modelfy JPG-to-GLB Converter](https://modelfy.art/3d-tools/file-converter/jpg/to/glb) — Free browser-based AI image-to-3D converter turning product photos and references directly into web-ready GLB and printable STL meshes.
 
 ---
 
