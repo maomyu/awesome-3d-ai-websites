@@ -110,14 +110,14 @@ Open-source MCP servers, agent skill packs, and programmatic video engines built
 - [Three.js Resources](https://threejsresources.com) — Community-curated hub of Three.js libraries, shaders, demos, and educational guides.
 - [24fps Agent Skills](https://24fps.dev/skills) — Curated directory of agent skills for motion graphics, product launch videos, and programmatic animation.
 - [motion3d-skills](https://github.com/maomyu/motion3d-skills) *(Maintainer · Free MIT · `v3.3.0`)* — Offline starter skills (3 HTML-to-MP4 video skills + 1 WebGL2 shader + 8 MIT design & 3D craft skills) and Taxonomy v2.1 router to 53 free MIT assets.
-- [motion3d-mcp](https://github.com/maomyu/motion3d-mcp) *(Maintainer · Free MIT · `v2.3.0`)* — Official MCP server (`motion3d-mcp@2.3.0`, 12 composable tools + OAuth 2.1 `login`) for catalog search, granular file reads, cross-framework integration plans, and zero-key install of 53 free MIT assets across 417 live works & skills.
+- [motion3d-mcp](https://github.com/maomyu/motion3d-mcp) *(Maintainer · Free MIT · `v2.3.2`)* — Official MCP server (`motion3d-mcp@2.3.2`, 12 composable tools + OAuth 2.1 `login`) for catalog search, granular file reads, cross-framework integration plans, and zero-key install of 53 free MIT assets across 417 live works & skills.
 - [Motion3D Official Shadcn Registry (`@motion3d`)](https://ui.shadcn.com/r/registries.json) *(Maintainer · Free MIT)* — Official Shadcn registry namespace (`npx shadcn@latest add @motion3d/<slug>` · [catalog](https://motion3d.dev/r/registry.json)) serving 26 standalone 60fps 3D/WebGL2 & WebGPU/TSL starter blocks (12 works + 14 TSL shaders).
 
 ---
 
 ## Motion3D 5-Pillar Showcase & Free MIT Starters
 
-Curated highlights maintained by [Motion3D](https://motion3d.dev) (`v3.3.0`) organized across its **5+1 Taxonomy v2.1 Pillars** (`417` verified assets = `108` 3D works [12 Free MIT + 96 Pro; 32 open watermark-free previews] + `309` Video Skills [41 Free MIT] = `53` Free MIT, plus `26` Free `@motion3d` Shadcn blocks, `8` Free MIT Design & 3D Craft Skills, and `11` free zero-login browser 3D tools). Every free MIT block installs anonymously via `npx shadcn@latest add @motion3d/<slug>` or `motion3d-mcp@2.3.0`. Browse all 108 works and 41 free video skills in [`docs/motion3d-directory.md`](docs/motion3d-directory.md), or explore [3D E-Commerce Hubs](https://motion3d.dev/ecommerce/), [Stack Comparisons](https://motion3d.dev/compare/), and the [2026 3D E-Commerce Performance Benchmark](https://motion3d.dev/benchmarks/3d-ecommerce-performance-2026/).
+Curated highlights maintained by [Motion3D](https://motion3d.dev) (`v3.3.0`) organized across its **5+1 Taxonomy v2.1 Pillars** (`417` verified assets = `108` 3D works [12 Free MIT + 96 Pro; 32 open watermark-free previews] + `309` Video Skills [41 Free MIT] = `53` Free MIT, plus `26` Free `@motion3d` Shadcn blocks, `8` Free MIT Design & 3D Craft Skills, and `11` free zero-login browser 3D tools). Every free MIT block installs anonymously via `npx shadcn@latest add @motion3d/<slug>` or `motion3d-mcp@2.3.2`. Browse all 108 works and 41 free video skills in [`docs/motion3d-directory.md`](docs/motion3d-directory.md), or explore [3D E-Commerce Hubs](https://motion3d.dev/ecommerce/), [Stack Comparisons](https://motion3d.dev/compare/), and the [2026 3D E-Commerce Performance Benchmark](https://motion3d.dev/benchmarks/3d-ecommerce-performance-2026/).
 
 <table>
   <tr>
@@ -198,7 +198,7 @@ Deterministic HTML-to-MP4 Agent Skills across `commercial` (208: `launch-film` 6
 - [4K Cinema Recorder & 9 More Local 3D Tools](https://motion3d.dev/tools/) *(Maintainer · 11 Free Tools)* — WebCodecs 4K H.264 MP4 recorder, Neural Cloth Hero Lab, 3DGS Bubble Portal Builder, WebGL Hero Generator, 3D Showcase Mockup, VFX Flipbook, Shopify Embed, Configurator & TCO Calculator.
 - [8 Free MIT Design & 3D Craft Agent Skills](https://motion3d.dev/assets/agent-skills/) *(Maintainer · Free MIT)* — `threejs-60fps-craft`, `threejs-dual-cinema`, `webgpu-tsl-blocks`, `ai-glb-to-webgpu`, `neural-cloth-physics`, `extract-design-md`, `web-taste-100-audit`, and `image-to-3d-hero` for Claude Code, Cursor & Codex.
 
-> Explore all **108 live 3D works** and **41 free MIT video skills** in [`docs/motion3d-directory.md`](docs/motion3d-directory.md), or install free MIT starters via `npx skills add maomyu/motion3d-skills` and `claude mcp add motion3d -- npx -y motion3d-mcp` (`motion3d-mcp@2.3.0`, 12 tools + OAuth 2.1).
+> Explore all **108 live 3D works** and **41 free MIT video skills** in [`docs/motion3d-directory.md`](docs/motion3d-directory.md), or install free MIT starters via `npx skills add maomyu/motion3d-skills` and `claude mcp add motion3d -- npx -y motion3d-mcp` (`motion3d-mcp@2.3.2`, 12 tools + OAuth 2.1).
 
 ---
 
@@ -235,7 +235,7 @@ Review the 5-Pillar candidate nominations and voting guide in [`docs/pinned-issu
 **`awesome-3d-ai-websites`** 是一份面向 3D Web 开发者与 AI 编程智能体（Claude Code、Cursor、Codex、Antigravity、OpenClaw）的社区精选清单：
 
 - **坚持社区生态平衡（63% 独立开源与顶级标杆）**：收录 Bruno Simon、Lusion、Active Theory、Igloo Inc.、Codrops、Shadertoy、Three.js、React Three Fiber、Drei、TresJS、OGL、GSAP、Lenis、Lygia、Remotion、HyperFrames、BlenderMCP 等 **52 项** 独立社区标杆、引擎、着色器与性能工具。
-- **按五大支柱重组的维护方（[Motion3D](https://motion3d.dev/zh/) `v3.3.0`）免费起步包**：按 **3D 整站（38）** · **首屏与区块（33）** · **交互组件（16）** · **场景与着色器（21）** · **视频 Skills（309）、8 套免费 MIT 设计与 3D 工艺 Skills 与 11 款免费在线 3D 工具** 清晰呈现，含 12 款永久免费 MIT 3D 源码 + 26 套官方 `@motion3d` Shadcn/TSL 区块（含 14 套 WebGPU+TSL）与 41 款免费 HTML-to-MP4 视频技能（合计 53 款永久免费 MIT 核心商用资产，适配 `motion3d-mcp@2.3.0` 12 工具 + OAuth 2.1）；完整 108 套 3D 作品与 41 套免费视频技能目录见 [`docs/motion3d-directory.md`](docs/motion3d-directory.md)。
+- **按五大支柱重组的维护方（[Motion3D](https://motion3d.dev/zh/) `v3.3.0`）免费起步包**：按 **3D 整站（38）** · **首屏与区块（33）** · **交互组件（16）** · **场景与着色器（21）** · **视频 Skills（309）、8 套免费 MIT 设计与 3D 工艺 Skills 与 11 款免费在线 3D 工具** 清晰呈现，含 12 款永久免费 MIT 3D 源码 + 26 套官方 `@motion3d` Shadcn/TSL 区块（含 14 套 WebGPU+TSL）与 41 款免费 HTML-to-MP4 视频技能（合计 53 款永久免费 MIT 核心商用资产，适配 `motion3d-mcp@2.3.2` 12 工具 + OAuth 2.1）；完整 108 套 3D 作品与 41 套免费视频技能目录见 [`docs/motion3d-directory.md`](docs/motion3d-directory.md)。
 - **欢迎提交 PR 与社区投票**：欢迎补充优质 3D 开源网站/工具（见 [CONTRIBUTING.md](CONTRIBUTING.md)），也欢迎参考 [`docs/pinned-issue-road-to-50-50.md`](docs/pinned-issue-road-to-50-50.md) 为下一批 MIT 免费解锁作品投票。
 
 ---
