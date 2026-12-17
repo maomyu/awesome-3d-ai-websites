@@ -50,6 +50,7 @@ Real, publicly accessible interactive 3D websites and creative-coding showcases 
 - [Neal.fun](https://neal.fun) — Collection of viral interactive web physics playgrounds and playful browser-native experiments.
 - [Patrick Heng](https://patrickheng.com) — High-craft creative developer portfolio demonstrating smooth WebGL mesh distortion and restrained typography.
 - [Studio Freight](https://studiofreight.com) — Creators of Lenis showcasing tactile scroll-choreographed brand sites and WebGL micro-interactions.
+- [Egor Galiy Portfolio](https://egor.digital) — Design engineer portfolio of Egor Galiy that opens on a live Three.js/WebGL portrait you can drag to rotate, followed by selected cases.
 - [Three.js Official Examples](https://threejs.org/examples/) — 400+ official WebGL2 and WebGPU reference scenes covering PBR materials, instancing, shadows, and post-processing.
 - [React Three Fiber Examples](https://r3f.docs.pmnd.rs/getting-started/examples) — Curated Poimandres gallery of declarative Three.js scenes, physics rigs, and glass shaders in React.
 - [Codrops WebGL Archive](https://tympanus.net/codrops/tag/webgl/) — Long-running editorial archive of production WebGL, GLSL, and kinetic UI tutorials with live demos and source code.
