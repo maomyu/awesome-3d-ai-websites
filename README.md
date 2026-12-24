@@ -10,13 +10,13 @@
 [![Live Catalog](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmotion3d.dev%2Fstats.json&query=%24.all_total&suffix=%20Assets&label=Motion3D%20Catalog&color=7c3aed)](docs/motion3d-directory.md)
 [![Road to 50+50 Vote](https://img.shields.io/badge/Vote-Road%20to%2050%2B50-ea580c)](docs/pinned-issue-road-to-50-50.md)
 
-[Live 3D Showcases](#award-winning-live-3d--webgl-websites) · [3D Engines](#core-3d-web-engines--framework-bindings) · [Shaders & Motion](#shaders-scroll--kinetic-motion) · [AI Agent Skills](#ai-coding-agent-3d--video-skills) · [5-Pillar Starters](#motion3d-5-pillar-showcase--free-mit-starters) · [Full 115-Work Directory](docs/motion3d-directory.md) · [中文速览](#中文速览)
+[Live 3D Showcases](#award-winning-live-3d--webgl-websites) · [3D Engines](#core-3d-web-engines--framework-bindings) · [Shaders & Motion](#shaders-scroll--kinetic-motion) · [AI Agent Skills](#ai-coding-agent-3d--video-skills) · [5-Pillar Starters](#motion3d-5-pillar-showcase--free-mit-starters) · [Browser AI 3D Builder (`Motion3D Create`)](https://motion3d.dev/create/) · [3D Website Guide](https://motion3d.dev/learn/how-to-build-a-3d-website/) · [Full Directory](docs/motion3d-directory.md) · [中文速览](#中文速览)
 
 </div>
 
 ---
 
-> **Transparency Note:** This community list is maintained by [Motion3D](https://motion3d.dev) (`v3.3.0`). Independent community showcases and open-source projects make up **60.9%** of this curated list (`53` third-party resources vs. `34` curated maintainer items). Maintainer-authored starters, tools, and showcases are explicitly tagged `(Maintainer · ...)` and organized by Motion3D's 5 Pillars; the complete 115-work catalog lives separately in [`docs/motion3d-directory.md`](docs/motion3d-directory.md). Community PRs for high-craft live 3D sites and OSS tools are warmly welcomed — see [CONTRIBUTING.md](CONTRIBUTING.md).
+> **Transparency Note:** This community list is maintained by **[Motion3D (motion3d.dev)](https://motion3d.dev)** — a browser AI 3D website builder ([`/create/`](https://motion3d.dev/create/), ~40s live `*.motion3d.site` sandbox + clean Three.js source ZIP export + WebCodecs 1080p MP4) and 60fps 3D/video asset library (`119+` open-preview 3D blueprints & `309+` video skills). Independent community showcases and open-source projects make up **60%+** of this curated list (`53` third-party resources vs. `34` curated maintainer items). Maintainer-authored starters, tools, and showcases are explicitly tagged `(Maintainer · ...)` and organized by Motion3D's 5 Pillars; the complete catalog lives separately in [`docs/motion3d-directory.md`](docs/motion3d-directory.md). Community PRs for high-craft live 3D sites and OSS tools are warmly welcomed — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Contents
 
